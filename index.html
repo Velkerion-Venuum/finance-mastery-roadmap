@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Mastery Roadmap - Cybernetic Learning Matrix</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --neon-cyan: #00ffff;
+            --neon-magenta: #ff00ff;
+            --neon-green: #39ff14;
+            --neon-orange: #ff8c00;
+            --neon-purple: #bf00ff;
+            --neon-pink: #ff1493;
+            --neon-yellow: #ffff00;
+            --dark-bg: #0a0a0a;
+            --darker-bg: #050505;
+            --grid-color: #111;
+        }
+
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: var(--darker-bg);
+            color: #ffffff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Cyberpunk Grid Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -2;
+            animation: gridPulse 4s ease-in-out infinite;
+        }
+
+        @keyframes gridPulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        /* Animated Background Particles */
+        .cyber-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .floating-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(1px);
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .floating-orb:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, var(--neon-cyan), transparent);
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-orb:nth-child(2) {
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle, var(--neon-magenta), transparent);
+            top: 60%;
+            left: 80%;
+            animation-delay: 2s;
+        }
+
+        .floating-orb:nth-child(3) {
+            width: 40px;
+            height: 40px;
+            background: radial-gradient(circle, var(--neon-green), transparent);
+            top: 80%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) translateX(0px) scale(1); opacity: 0.7; }
+            25% { transform: translateY(-30px) translateX(20px) scale(1.1); opacity: 0.9; }
+            50% { transform: translateY(-50px) translateX(-10px) scale(0.9); opacity: 0.5; }
+            75% { transform: translateY(-20px) translateX(-30px) scale(1.05); opacity: 0.8; }
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Futuristic Header */
+        .header {
+            text-align: center;
+            margin-bottom: 80px;
+            padding: 60px 40px;
+            background: linear-gradient(135deg, 
+                rgba(0, 255, 255, 0.1), 
+                rgba(255, 0, 255, 0.1), 
+                rgba(57, 255, 20, 0.1)
+            );
+            border-radius: 30px;
+            backdrop-filter: blur(20px);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, var(--neon-cyan), var(--neon-magenta), var(--neon-green), var(--neon-orange));
+            border-radius: 32px;
+            z-index: -1;
+            animation: borderGlow 3s linear infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(180deg); }
+        }
+
+        .header h1 {
+            font-family: 'Orbitron', monospace;
+            font-size: 4.5rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, var(--neon-cyan), var(--neon-magenta), var(--neon-green));
+            background-size: 200% 200%;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            text-shadow: 0 0 50px rgba(0, 255, 255, 0.8);
+            animation: textShimmer 3s ease-in-out infinite;
+            letter-spacing: 3px;
+        }
+
+        @keyframes textShimmer {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .header .subtitle {
+            font-family: 'Orbitron', monospace;
+            font-size: 2rem;
+            color: var(--neon-orange);
+            font-weight: 700;
+            letter-spacing: 5px;
+            text-shadow: 0 0 30px var(--neon-orange);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); text-shadow: 0 0 30px var(--neon-orange); }
+            50% { transform: scale(1.05); text-shadow: 0 0 50px var(--neon-orange); }
+        }
+
+        /* Phase Containers */
+        .phase {
+            margin-bottom: 100px;
+            background: linear-gradient(135deg, 
+                rgba(0, 0, 0, 0.8), 
+                rgba(17, 17, 34, 0.6)
+            );
+            border-radius: 25px;
+            padding: 50px;
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            backdrop-filter: blur(15px);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 
+                0 20px 40px rgba(0, 255, 255, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .phase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(0, 255, 255, 0.1), 
+                transparent
+            );
+            animation: sweep 6s linear infinite;
+        }
+
+        @keyframes sweep {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .phase-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .phase-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+            position: relative;
+        }
+
+        .phase1 .phase-title { 
+            color: var(--neon-magenta);
+            text-shadow: 0 0 40px var(--neon-magenta);
+            animation: neonFlicker 4s ease-in-out infinite;
+        }
+        
+        .phase2 .phase-title { 
+            color: var(--neon-cyan);
+            text-shadow: 0 0 40px var(--neon-cyan);
+            animation: neonFlicker 4s ease-in-out infinite 1s;
+        }
+        
+        .phase3 .phase-title { 
+            color: var(--neon-green);
+            text-shadow: 0 0 40px var(--neon-green);
+            animation: neonFlicker 4s ease-in-out infinite 2s;
+        }
+        
+        .priority .phase-title { 
+            color: var(--neon-yellow);
+            text-shadow: 0 0 40px var(--neon-yellow);
+            animation: neonFlicker 4s ease-in-out infinite 0.5s;
+        }
+        
+        .hacks .phase-title { 
+            color: var(--neon-orange);
+            text-shadow: 0 0 40px var(--neon-orange);
+            animation: neonFlicker 4s ease-in-out infinite 1.5s;
+        }
+
+        @keyframes neonFlicker {
+            0%, 100% { 
+                opacity: 1; 
+                text-shadow: 0 0 40px currentColor;
+            }
+            5% { 
+                opacity: 0.8; 
+                text-shadow: 0 0 20px currentColor;
+            }
+            10% { 
+                opacity: 1; 
+                text-shadow: 0 0 60px currentColor;
+            }
+            15% { 
+                opacity: 0.9; 
+                text-shadow: 0 0 30px currentColor;
+            }
+            20% { 
+                opacity: 1; 
+                text-shadow: 0 0 40px currentColor;
+            }
+        }
+
+        .phase-skills {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-style: italic;
+            margin-bottom: 15px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* Books Grid */
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Book Cards - Cyberpunk Style */
+        .book-card {
+            background: linear-gradient(145deg, 
+                rgba(0, 0, 0, 0.9), 
+                rgba(17, 17, 34, 0.8)
+            );
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid rgba(0, 255, 255, 0.4);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            box-shadow: 
+                0 10px 30px rgba(0, 0, 0, 0.5),
+                0 0 20px rgba(0, 255, 255, 0.1);
+        }
+
+        .book-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, 
+                transparent, 
+                rgba(0, 255, 255, 0.05), 
+                transparent
+            );
+            transform: rotate(45deg);
+            transition: all 0.6s ease;
+            opacity: 0;
+        }
+
+        .book-card:hover {
+            transform: translateY(-15px) rotateX(5deg);
+            border-color: var(--neon-cyan);
+            box-shadow: 
+                0 25px 50px rgba(0, 255, 255, 0.2),
+                0 0 40px var(--neon-cyan);
+        }
+
+        .book-card:hover::before {
+            opacity: 1;
+            transform: rotate(45deg) translate(50px, 50px);
+        }
+
+        /* Holographic Book Covers */
+        .book-cover {
+            width: 160px;
+            height: 220px;
+            margin: 0 auto 25px;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(0, 255, 255, 0.6);
+            box-shadow: 
+                0 0 20px rgba(0, 255, 255, 0.3),
+                inset 0 0 20px rgba(0, 0, 0, 0.5);
+            transition: all 0.4s ease;
+        }
+
+        .book-cover::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.2), 
+                transparent
+            );
+            animation: hologram 3s linear infinite;
+            z-index: 2;
+        }
+
+        @keyframes hologram {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .book-cover:hover {
+            transform: scale(1.05) rotateY(10deg);
+            border-color: var(--neon-magenta);
+            box-shadow: 
+                0 0 30px var(--neon-magenta),
+                inset 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .book-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .book-placeholder {
+            font-size: 1rem;
+            color: var(--neon-cyan);
+            text-align: center;
+            padding: 20px 10px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            font-weight: 600;
+            text-shadow: 0 0 10px var(--neon-cyan);
+        }
+
+        .book-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            line-height: 1.3;
+            color: #ffffff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        .book-authors {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        /* Neon Priority Badges */
+        .priority-badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Orbitron', monospace;
+        }
+
+        .critical {
+            background: linear-gradient(45deg, var(--neon-magenta), var(--neon-pink));
+            color: white;
+            box-shadow: 
+                0 0 20px var(--neon-magenta),
+                inset 0 0 20px rgba(255, 255, 255, 0.1);
+            animation: criticalPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes criticalPulse {
+            0%, 100% { box-shadow: 0 0 20px var(--neon-magenta); }
+            50% { box-shadow: 0 0 40px var(--neon-magenta), 0 0 60px var(--neon-pink); }
+        }
+
+        .high {
+            background: linear-gradient(45deg, var(--neon-orange), var(--neon-yellow));
+            color: black;
+            box-shadow: 
+                0 0 20px var(--neon-orange),
+                inset 0 0 20px rgba(255, 255, 255, 0.1);
+            animation: highPulse 2s ease-in-out infinite 0.5s;
+        }
+
+        @keyframes highPulse {
+            0%, 100% { box-shadow: 0 0 20px var(--neon-orange); }
+            50% { box-shadow: 0 0 40px var(--neon-orange), 0 0 60px var(--neon-yellow); }
+        }
+
+        .medium {
+            background: linear-gradient(45deg, var(--neon-cyan), var(--neon-green));
+            color: black;
+            box-shadow: 
+                0 0 20px var(--neon-cyan),
+                inset 0 0 20px rgba(255, 255, 255, 0.1);
+            animation: mediumPulse 2s ease-in-out infinite 1s;
+        }
+
+        @keyframes mediumPulse {
+            0%, 100% { box-shadow: 0 0 20px var(--neon-cyan); }
+            50% { box-shadow: 0 0 40px var(--neon-cyan), 0 0 60px var(--neon-green); }
+        }
+
+        /* Specialization Tracks */
+        .specialization-tracks {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 50px;
+            margin-top: 40px;
+        }
+
+        .track {
+            background: linear-gradient(135deg, 
+                rgba(0, 0, 0, 0.8), 
+                rgba(17, 17, 34, 0.6)
+            );
+            border-radius: 20px;
+            padding: 40px;
+            border: 2px solid rgba(0, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .track::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 22px;
+            z-index: -1;
+        }
+
+        .track.investing::before {
+            background: linear-gradient(45deg, var(--neon-magenta), var(--neon-pink));
+            animation: trackGlow 4s linear infinite;
+        }
+
+        .track.quant::before {
+            background: linear-gradient(45deg, var(--neon-cyan), var(--neon-green));
+            animation: trackGlow 4s linear infinite 1s;
+        }
+
+        .track.behavioral::before {
+            background: linear-gradient(45deg, var(--neon-purple), var(--neon-cyan));
+            animation: trackGlow 4s linear infinite 2s;
+        }
+
+        @keyframes trackGlow {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+
+        .track-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+
+        .track.investing .track-title { 
+            color: var(--neon-magenta);
+            text-shadow: 0 0 30px var(--neon-magenta);
+        }
+        .track.quant .track-title { 
+            color: var(--neon-cyan);
+            text-shadow: 0 0 30px var(--neon-cyan);
+        }
+        .track.behavioral .track-title { 
+            color: var(--neon-purple);
+            text-shadow: 0 0 30px var(--neon-purple);
+        }
+
+        /* Hack List */
+        .hack-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .hack-item {
+            background: linear-gradient(135deg, 
+                rgba(0, 0, 0, 0.8), 
+                rgba(255, 140, 0, 0.1)
+            );
+            margin: 20px 0;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid var(--neon-orange);
+            font-size: 1.2rem;
+            line-height: 1.6;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 140, 0, 0.2);
+        }
+
+        .hack-item::before {
+            content: '⚡';
+            margin-right: 15px;
+            font-size: 1.5rem;
+            color: var(--neon-yellow);
+            text-shadow: 0 0 10px var(--neon-yellow);
+            animation: sparkle 2s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.2) rotate(180deg); }
+        }
+
+        .hack-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(255, 140, 0, 0.4);
+            border-left-color: var(--neon-yellow);
+        }
+
+        /* Priority List */
+        .priority-list {
+            background: linear-gradient(135deg, 
+                rgba(0, 0, 0, 0.9), 
+                rgba(255, 255, 0, 0.05)
+            );
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+            border: 2px solid rgba(255, 255, 0, 0.3);
+            backdrop-filter: blur(15px);
+        }
+
+        .priority-item {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 0, 0.2);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .priority-item:hover {
+            background: rgba(255, 255, 0, 0.05);
+            padding-left: 10px;
+        }
+
+        .priority-item:last-child {
+            border-bottom: none;
+        }
+
+        .priority-number {
+            background: linear-gradient(45deg, var(--neon-yellow), var(--neon-orange));
+            color: black;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-family: 'Orbitron', monospace;
+            margin-right: 25px;
+            flex-shrink: 0;
+            box-shadow: 
+                0 0 20px var(--neon-yellow),
+                inset 0 0 10px rgba(0, 0, 0, 0.2);
+            animation: numberGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes numberGlow {
+            0%, 100% { box-shadow: 0 0 20px var(--neon-yellow); }
+            50% { box-shadow: 0 0 40px var(--neon-yellow), 0 0 60px var(--neon-orange); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 3rem;
+            }
+            
+            .phase-title {
+                font-size: 2.5rem;
+            }
+            
+            .books-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 30px;
+            }
+            
+            .specialization-tracks {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .book-cover {
+                width: 140px;
+                height: 200px;
+            }
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--darker-bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(var(--neon-cyan), var(--neon-magenta));
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(var(--neon-magenta), var(--neon-cyan));
+        }
+
+        /* Loading Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .phase {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .phase:nth-child(1) { animation-delay: 0.1s; }
+        .phase:nth-child(2) { animation-delay: 0.2s; }
+        .phase:nth-child(3) { animation-delay: 0.3s; }
+        .phase:nth-child(4) { animation-delay: 0.4s; }
+        .phase:nth-child(5) { animation-delay: 0.5s; }
+        .phase:nth-child(6) { animation-delay: 0.6s; }
+    </style>
+</head>
+<body>
+    <div class="cyber-background">
+        <div class="floating-orb"></div>
+        <div class="floating-orb"></div>
+        <div class="floating-orb"></div>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>FINANCE MASTERY ROADMAP</h1>
+            <div class="subtitle">CYBERNETIC LEARNING MATRIX</div>
+        </div>
+
+        <div class="phase phase1">
+            <div class="phase-header">
+                <h2 class="phase-title">PHASE 1: FOUNDATIONS</h2>
+                <div class="phase-skills">DOMINATE THE CORE</div>
+                <div class="phase-skills">Skills: Accounting Fluency, Corporate Finance Engine, Quantitative Brutality</div>
+            </div>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51XBfZKL+-L.jpg" alt="Financial Statement Analysis" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/1119457149.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Financial Statement Analysis<br>Fridson & Alvarez</div>'}">
+                    </div>
+                    <div class="book-title">Financial Statement Analysis</div>
+                    <div class="book-authors">Martin Fridson & Fernando Alvarez</div>
+                    <span class="priority-badge critical">CRITICAL</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51lsZXdKN9L.jpg" alt="Warren Buffett and the Interpretation of Financial Statements" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/1416573186.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Warren Buffett and the<br>Interpretation of<br>Financial Statements</div>'}">
+                    </div>
+                    <div class="book-title">Warren Buffett and the Interpretation of Financial Statements</div>
+                    <div class="book-authors">Mary Buffett & David Clark</div>
+                    <span class="priority-badge high">HIGH</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51V1BNnxODL.jpg" alt="Principles of Corporate Finance" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/1260565556.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Principles of<br>Corporate Finance<br>Brealey, Myers, Allen</div>'}">
+                    </div>
+                    <div class="book-title">Principles of Corporate Finance</div>
+                    <div class="book-authors">Brealey, Myers, Allen</div>
+                    <span class="priority-badge critical">CRITICAL</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/41JEOzc9BkL.jpg" alt="Valuation: Measuring and Managing the Value of Companies" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/1119611865.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Valuation: Measuring<br>and Managing the Value<br>of Companies (McKinsey)</div>'}">
+                    </div>
+                    <div class="book-title">Valuation: Measuring and Managing the Value of Companies</div>
+                    <div class="book-authors">McKinsey & Company</div>
+                    <span class="priority-badge high">HIGH</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/41rFD8zn7ML.jpg" alt="Mathematics for Finance" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0387212922.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Mathematics<br>for Finance<br>Steele</div>'}">
+                    </div>
+                    <div class="book-title">Mathematics for Finance</div>
+                    <div class="book-authors">Robert Steele</div>
+                    <span class="priority-badge high">HIGH</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51XhzVgN6UL.jpg" alt="Options, Futures, and Other Derivatives" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0134631951.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Options, Futures,<br>and Other Derivatives<br>Hull</div>'}">
+                    </div>
+                    <div class="book-title">Options, Futures, and Other Derivatives</div>
+                    <div class="book-authors">John C. Hull</div>
+                    <span class="priority-badge medium">MEDIUM</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="phase phase2">
+            <div class="phase-header">
+                <h2 class="phase-title">PHASE 2: MARKETS</h2>
+                <div class="phase-skills">SEE THE MATRIX</div>
+                <div class="phase-skills">Skills: Trading & Market Microstructure, Macro & Systemic Risk</div>
+            </div>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/41gPeGOhM8L.jpg" alt="Trading and Exchanges" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0195144708.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Trading and Exchanges<br>Larry Harris</div>'}">
+                    </div>
+                    <div class="book-title">Trading and Exchanges</div>
+                    <div class="book-authors">Larry Harris</div>
+                    <span class="priority-badge high">HIGH</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51HYwSKCnZL.jpg" alt="Market Wizards" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0887309984.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Market Wizards<br>Jack Schwager</div>'}">
+                    </div>
+                    <div class="book-title">Market Wizards</div>
+                    <div class="book-authors">Jack Schwager</div>
+                    <span class="priority-badge medium">MEDIUM</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51rHOGIHqJL.jpg" alt="The Economics of Money, Banking and Financial Markets" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0134734505.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>The Economics of Money,<br>Banking and Financial Markets<br>Mishkin</div>'}">
+                    </div>
+                    <div class="book-title">The Economics of Money, Banking and Financial Markets</div>
+                    <div class="book-authors">Frederic S. Mishkin</div>
+                    <span class="priority-badge critical">CRITICAL</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://m.media-amazon.com/images/I/51WEBd7RJXL.jpg" alt="This Time Is Different" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0691142165.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>This Time Is Different<br>Reinhart & Rogoff</div>'}">
+                    </div>
+                    <div class="book-title">This Time Is Different</div>
+                    <div class="book-authors">Carmen M. Reinhart & Kenneth S. Rogoff</div>
+                    <span class="priority-badge high">HIGH</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="phase phase3">
+            <div class="phase-header">
+                <h2 class="phase-title">PHASE 3: SPECIALIZATION</h2>
+                <div class="phase-skills">CHOOSE YOUR WEAPON</div>
+            </div>
+            <div class="specialization-tracks">
+                <div class="track investing">
+                    <h3 class="track-title">TRACK: INVESTING</h3>
+                    <div class="books-grid">
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51D6p5YzQsL.jpg" alt="Security Analysis" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0070594937.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Security Analysis<br>Graham & Dodd</div>'}">
+                            </div>
+                            <div class="book-title">Security Analysis</div>
+                            <div class="book-authors">Benjamin Graham & David Dodd</div>
+                            <span class="priority-badge critical">CRITICAL</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51g2SdVJKaL.jpg" alt="The Intelligent Investor" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0060555661.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>The Intelligent Investor<br>Benjamin Graham</div>'}">
+                            </div>
+                            <div class="book-title">The Intelligent Investor</div>
+                            <div class="book-authors">Benjamin Graham</div>
+                            <span class="priority-badge critical">CRITICAL</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51VG46360WL.jpg" alt="Common Stocks and Uncommon Profits" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0471445509.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Common Stocks and<br>Uncommon Profits<br>Philip Fisher</div>'}">
+                            </div>
+                            <div class="book-title">Common Stocks and Uncommon Profits</div>
+                            <div class="book-authors">Philip Fisher</div>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="track quant">
+                    <h3 class="track-title">TRACK: QUANTITATIVE</h3>
+                    <div class="books-grid">
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51SCLF0RJXL.jpg" alt="Quantitative Portfolio Management" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0470249781.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Quantitative Portfolio<br>Management<br>Chincarini & Kim</div>'}">
+                            </div>
+                            <div class="book-title">Quantitative Portfolio Management</div>
+                            <div class="book-authors">Ludwig Chincarini & Daehwan Kim</div>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51XBfZKL+-L.jpg" alt="Active Portfolio Management" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0070248826.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Active Portfolio<br>Management<br>Grinold & Kahn</div>'}">
+                            </div>
+                            <div class="book-title">Active Portfolio Management</div>
+                            <div class="book-authors">Richard Grinold & Ronald Kahn</div>
+                            <span class="priority-badge critical">CRITICAL</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/41rFD8zn7ML.jpg" alt="Machine Learning for Asset Managers" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/1108792898.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Machine Learning for<br>Asset Managers<br>Marcos López de Prado</div>'}">
+                            </div>
+                            <div class="book-title">Machine Learning for Asset Managers</div>
+                            <div class="book-authors">Marcos López de Prado</div>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="track behavioral">
+                    <h3 class="track-title">TRACK: BEHAVIORAL</h3>
+                    <div class="books-grid">
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/41shsOUV5jL.jpg" alt="Thinking, Fast and Slow" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0374533555.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Thinking, Fast and Slow<br>Daniel Kahneman</div>'}">
+                            </div>
+                            <div class="book-title">Thinking, Fast and Slow</div>
+                            <div class="book-authors">Daniel Kahneman</div>
+                            <span class="priority-badge critical">CRITICAL</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/41VKohKP4UL.jpg" alt="Behavioral Finance and Wealth Management" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0471648086.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Behavioral Finance and<br>Wealth Management<br>Michael Pompian</div>'}">
+                            </div>
+                            <div class="book-title">Behavioral Finance and Wealth Management</div>
+                            <div class="book-authors">Michael Pompian</div>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://m.media-amazon.com/images/I/51HYwSKCnZL.jpg" alt="Predictably Irrational" onerror="this.src='https://images-na.ssl-images-amazon.com/images/P/0061353248.01.L.jpg'; this.onerror=function(){this.parentNode.innerHTML='<div class=book-placeholder>Predictably Irrational<br>Dan Ariely</div>'}">
+                            </div>
+                            <div class="book-title">Predictably Irrational</div>
+                            <div class="book-authors">Dan Ariely</div>
+                            <span class="priority-badge medium">MEDIUM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="phase priority">
+            <div class="phase-header">
+                <h2 class="phase-title">PRIORITY MATRIX</h2>
+                <div class="phase-skills">EXECUTION SEQUENCE</div>
+            </div>
+            <div class="priority-list">
+                <div class="priority-item">
+                    <div class="priority-number">1</div>
+                    <div>Master Financial Statement Analysis - This is your foundation. Without this, everything else is noise.</div>
+                </div>
+                <div class="priority-item">
+                    <div class="priority-number">2</div>
+                    <div>Absorb Principles of Corporate Finance - The mathematical engine of finance. Non-negotiable.</div>
+                </div>
+                <div class="priority-item">
+                    <div class="priority-number">3</div>
+                    <div>Understand Market Structure via Trading and Exchanges - Know how the game is actually played.</div>
+                </div>
+                <div class="priority-item">
+                    <div class="priority-number">4</div>
+                    <div>Choose Your Specialization Track - Investing, Quantitative, or Behavioral. Pick one, dominate it.</div>
+                </div>
+                <div class="priority-item">
+                    <div class="priority-number">5</div>
+                    <div>Build Real-World Experience - Theory without practice is academic masturbation.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="phase hacks">
+            <div class="phase-header">
+                <h2 class="phase-title">LEARNING HACKS</h2>
+                <div class="phase-skills">ACCELERATED ACQUISITION</div>
+            </div>
+            <ul class="hack-list">
+                <li class="hack-item">Read financial statements of 100 companies before touching any other book. Pattern recognition beats theory.</li>
+                <li class="hack-item">Build financial models from scratch. Excel mastery is non-negotiable in finance.</li>
+                <li class="hack-item">Follow earnings calls and investor presentations. Real-world application trumps textbook knowledge.</li>
+                <li class="hack-item">Join finance communities and forums. Network effects compound learning exponentially.</li>
+                <li class="hack-item">Practice with paper trading before risking real capital. Mistakes are cheaper in simulation.</li>
+                <li class="hack-item">Read annual reports of Berkshire Hathaway from 1980-present. Warren Buffett's letters are a masterclass.</li>
+                <li class="hack-item">Subscribe to financial news and analysis. Stay current with market movements and trends.</li>
+                <li class="hack-item">Learn programming (Python/R) for quantitative analysis. Automation scales your capabilities.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
